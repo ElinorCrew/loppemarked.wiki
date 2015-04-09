@@ -1,8 +1,5 @@
-Skattekartet project wiki
-=========================
+### Welcome fearless developer!
 
 This wiki contains development documentation for the Skattekartet project. Within it you'll find information about project setup, structure routines and common tasks.
 
-Currently the following topics are covered:
-
-* NPM and Grunt automation 
+The currently covered topics are listed in the sidebar.
